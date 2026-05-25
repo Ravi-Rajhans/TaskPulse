@@ -1,6 +1,6 @@
-# Syntra | Premium Team Task Manager
+# TaskPulse | Premium Team Task Manager
 
-Syntra is a state-of-the-art, full-stack team collaboration and task management platform. Built with a unified monorepo design, it serves a highly interactive React SPA served by a robust Express API backed by Prisma ORM.
+TaskPulse is a state-of-the-art, full-stack team collaboration and task management platform. Built with a unified monorepo design, it serves a highly interactive React SPA served by a robust Express API backed by Prisma ORM.
 
 ## 🚀 Key Features
 
@@ -54,7 +54,7 @@ Syntra is a state-of-the-art, full-stack team collaboration and task management 
 
 ## 💻 Local Quick Start
 
-Syntra automatically sets up a SQLite database locally so you don't need a PostgreSQL server installed.
+TaskPulse automatically sets up a SQLite database locally so you don't need a PostgreSQL server installed.
 
 ### 1. Clone & Install Dependencies
 From the root directory:
@@ -96,14 +96,14 @@ npm run start
 
 ## 🌐 Railway Deployment (Step-by-Step)
 
-The monorepo structure allows Syntra to be deployed to Railway in one click as a single web service with a PostgreSQL database addon.
+The monorepo structure allows TaskPulse to be deployed to Railway in one click as a single web service with a PostgreSQL database addon.
 
 ### Step 1: Push Code to GitHub
 Create a repository on GitHub and push the code:
 ```bash
 git init
 git add .
-git commit -m "Initial commit of Syntra Task Manager"
+git commit -m "Initial commit of TaskPulse Task Manager"
 git branch -M main
 git remote add origin <your-github-repo-url>
 git push -u origin main

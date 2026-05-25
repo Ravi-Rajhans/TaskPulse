@@ -21,7 +21,7 @@ const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [user, setUser] = useState<User | null>(null);
-  const [token, setToken] = useState<string | null>(localStorage.getItem('syntra_token'));
+  const [token, setToken] = useState<string | null>(localStorage.getItem('taskpulse_token'));
   const [loading, setLoading] = useState(true);
 
   // Authenticate user on load if token exists
@@ -74,7 +74,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
 
     const { user: loggedUser, token: authToken } = result.data;
-    localStorage.setItem('syntra_token', authToken);
+    localStorage.setItem('taskpulse_token', authToken);
     setToken(authToken);
     setUser(loggedUser);
   };
@@ -95,13 +95,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
 
     const { user: registeredUser, token: authToken } = result.data;
-    localStorage.setItem('syntra_token', authToken);
+    localStorage.setItem('taskpulse_token', authToken);
     setToken(authToken);
     setUser(registeredUser);
   };
 
   const logout = () => {
-    localStorage.removeItem('syntra_token');
+    localStorage.removeItem('taskpulse_token');
     setToken(null);
     setUser(null);
   };

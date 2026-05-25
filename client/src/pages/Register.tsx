@@ -43,11 +43,11 @@ const Register: React.FC = () => {
         <div className="auth-header">
           <div className="logo" style={{ justifyContent: 'center', marginBottom: '16px' }}>
             <CheckSquare size={32} color="currentColor" />
-            <span>Syntra</span>
+            <span>TaskPulse</span>
           </div>
           <h2 style={{ fontSize: '24px', fontWeight: 700 }}>Get Started</h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '14px', marginTop: '6px' }}>
-            Join Syntra and track your team projects
+            Join TaskPulse and track your team projects
           </p>
         </div>
 
