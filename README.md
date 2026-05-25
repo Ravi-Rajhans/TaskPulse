@@ -1,5 +1,7 @@
 # TaskPulse | Premium Team Task Manager
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Ravi-Rajhans/TaskPulse)
+
 TaskPulse is a state-of-the-art, full-stack team collaboration and task management platform. Built with a unified monorepo design, it serves a highly interactive React SPA served by a robust Express API backed by Prisma ORM.
 
 ## 🚀 Key Features
