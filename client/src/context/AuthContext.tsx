@@ -19,6 +19,20 @@ interface AuthContextType {
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
+const parseJsonResponse = async (response: Response) => {
+  const text = await response.text();
+
+  if (!text) {
+    return {};
+  }
+
+  try {
+    return JSON.parse(text);
+  } catch {
+    return {};
+  }
+};
+
 export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [user, setUser] = useState<User | null>(null);
   const [token, setToken] = useState<string | null>(localStorage.getItem('taskpulse_token'));
@@ -39,7 +53,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           },
         });
         
-        const result = await response.json();
+        const result = await parseJsonResponse(response);
         
         if (response.ok && result.status === 'success') {
           setUser(result.data.user);
@@ -67,7 +81,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       body: JSON.stringify({ email, password }),
     });
 
-    const result = await response.json();
+    const result = await parseJsonResponse(response);
 
     if (!response.ok) {
       throw new Error(result.message || 'Login failed');
@@ -88,7 +102,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       body: JSON.stringify({ name, email, password }),
     });
 
-    const result = await response.json();
+    const result = await parseJsonResponse(response);
 
     if (!response.ok) {
       throw new Error(result.message || 'Signup failed');
@@ -123,7 +137,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       headers,
     });
 
-    const result = await response.json().catch(() => ({}));
+    const result = await parseJsonResponse(response);
 
     if (!response.ok) {
       throw new Error(result.message || `API request failed with status: ${response.status}`);
