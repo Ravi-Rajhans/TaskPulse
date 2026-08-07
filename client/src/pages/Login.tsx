@@ -37,7 +37,7 @@ const Login: React.FC = () => {
         <div className="auth-header">
           <div className="logo" style={{ justifyContent: 'center', marginBottom: '16px' }}>
             <CheckSquare size={32} color="currentColor" />
-            <span>Syntra</span>
+            <span>TaskPulse</span>
           </div>
           <h2 style={{ fontSize: '24px', fontWeight: 700 }}>Welcome Back</h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '14px', marginTop: '6px' }}>

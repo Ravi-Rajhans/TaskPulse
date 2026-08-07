@@ -28,7 +28,7 @@ const Sidebar: React.FC = () => {
     <div className="sidebar">
       <div className="logo">
         <CheckSquare size={26} color="currentColor" />
-        <span>Syntra</span>
+        <span>TaskPulse</span>
       </div>
 
       <nav style={{ flex: 1 }}>
